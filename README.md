@@ -1,6 +1,6 @@
 # Amber Core
 
-CLI Python para **validar estrutura mínima de repositórios** — portfólio **Johnn** (Dev Strata).
+CLI Python para **validar estrutura mínima de repositórios** — portfólio **John Norelly** (Dev Strata).
 
 Preserva qualidade: README, `.gitignore`, `LICENSE` e pastas recomendadas — como âmbar preserva o essencial.
 
@@ -38,4 +38,4 @@ pytest
 
 ## Licença
 
-MIT © Johnn
+MIT © John Norelly
