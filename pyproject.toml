@@ -1,7 +1,7 @@
 [project]
 name = "amber-core"
 version = "1.0.0"
-description = "CLI Python para validar estrutura de repositórios — Dev Strata by John Norelly"
+description = "CLI Python - marca JNorelly by John Norelly"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

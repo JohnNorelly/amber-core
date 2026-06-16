@@ -12,7 +12,7 @@ from amber_core.validator import validate_repo
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="amber-core",
-        description="Valida estrutura mínima de repositórios Dev Strata (John Norelly).",
+        description="Valida estrutura minima de repositorios - marca JNorelly (John Norelly).",
     )
     parser.add_argument(
         "path",

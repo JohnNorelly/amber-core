@@ -1,3 +1,3 @@
-"""Amber Core — validação de repositórios Dev Strata."""
+"""JNorelly CLI - validacao de repositorios."""
 
 __version__ = "1.0.0"
