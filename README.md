@@ -1,41 +1,16 @@
-# Amber Core
+# JNorelly CLI
 
-CLI Python para **validar estrutura mínima de repositórios** — portfólio **John Norelly** (Dev Strata).
-
-Preserva qualidade: README, `.gitignore`, `LICENSE` e pastas recomendadas — como âmbar preserva o essencial.
-
-## Instalação
-
-```bash
-pip install -e .
-```
+CLI Python da marca **JNorelly** — valida estrutura minima de repositorios.
 
 ## Uso
 
 ```bash
+pip install -e .
 amber-core .
-amber-core ../strata-api
 ```
 
-Saída exemplo:
+> O pacote interno mantem o nome `amber-core`; o repo e a marca sao **JNorelly**.
 
-```text
-✓ file:README.md: ok
-✓ file:.gitignore: ok
-✗ dir:tests: Pasta recomendada ausente: tests/
-```
+## Licenca
 
-## Stack
-
-Python 3.10+ · argparse · dataclasses · pytest
-
-## Testes
-
-```bash
-pip install -e ".[dev]"
-pytest
-```
-
-## Licença
-
-MIT © John Norelly
+MIT © JNorelly · John Norelly
